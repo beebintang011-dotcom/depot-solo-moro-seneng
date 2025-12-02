@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depot Solo Moro Seneng</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #FFF8DC; /* Latar kuning muda */
+            color: #333;
+        }
+        header {
+            background-color: #FF5733; /* Merah */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            background-image: url('https://source.unsplash.com/featured/?food,indonesian'); /* Placeholder gambar makanan */
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5); /* Overlay gelap untuk teks terbaca */
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+        .btn {
+            background-color: #FFC300; /* Kuning */
+            color: #333;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .btn:hover {
+            background-color: #FF8C00;
+        }
+        .menu {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .menu h2 {
+            color: #FF5733;
+            font-size: 2.5em;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .menu-item {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .menu-item:hover {
+            transform: scale(1.05);
+        }
+        .menu-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .menu-item h3 {
+            margin: 15px;
+            color: #FF5733;
+        }
+        .menu-item p {
+            margin: 0 15px 15px;
+            color: #666;
+        }
+        .about {
+            background-color: #FF5733;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .about h2 {
+            font-size: 2.5em;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        footer a {
+            color: #FFC300;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+            .hero p {
+                font-size: 1.2em;
+            }
+            .menu h2 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Depot Solo Moro Seneng</h1>
+        <nav>
+            <a href="#hero">Beranda</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">Tentang Kami</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Selamat Datang di Depot Solo Moro Seneng!</h1>
+            <p>Nikmati hidangan lezat: Bakso Urat, Nasi Goreng, Mie Goreng, Mie Kuah, Mie Ayam, Soto Ayam, dan Soto Daging.</p>
+            <a href="#menu" class="btn">Lihat Menu</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2>Menu Spesialis Kami</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/featured/?bakso-urat,meatballs" alt="Bakso Urat">
+                <h3>Bakso Urat</h3>
+                <p>Bakso daging sapi dengan urat yang kenyal, disajikan dengan kuah gurih dan sambal.</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/featured/?nasi-goreng,indonesian-fried-rice" alt="Nasi Goreng">
+                <h3>Nasi Goreng</h3>
+                <p>Nasi goreng spesial dengan telur, ayam, dan sayuran segar.</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/featured/?mie-goreng,fried-noodles" alt="Mie Goreng">
+                <h3>Mie Goreng</h3>
+                <p>Mie goreng pedas dengan bakso dan sayuran, cocok untuk makan siang.</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/featured/?mie-kuah,noodle-soup" alt="Mie Kuah">
+                <h3>Mie Kuah</h3>
+                <p>Mie kuah hangat dengan kaldu ayam dan topping daging.</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/featured/?mie-ayam,chicken-noodles" alt="Mie Ayam">
+                <h3>Mie Ayam</h3>
+                <p>Mie ayam klasik dengan ayam suwir dan kuah kaldu.</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/featured/?soto-ayam,chicken-soup" alt="Soto Ayam">
+                <h3>Soto Ayam</h3>
+                <p>Soto ayam dengan kuah kuning, ayam empuk, dan pelengkap.</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/featured/?soto-daging,beef-soup" alt="Soto Daging">
+                <h3>Soto Daging</h3>
+                <p>Soto daging sapi dengan kuah bening dan daging tender.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Tentang Kami</h2>
+        <p>Depot Solo Moro Seneng adalah tempat makan favorit untuk pecinta kuliner Indonesia. Kami menggunakan bahan segar dan resep turun-temurun. Kunjungi kami di [Alamat Anda] atau pesan via WhatsApp!</p>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2023 Depot Solo Moro Seneng. Hubungi kami: <a href="tel:+628123456789">+62 812-3456-789</a> | Email: info@depotsolomoro.com</p>
+    </footer>
+</body>
+</html>
